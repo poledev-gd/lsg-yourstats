@@ -45,11 +45,10 @@ const changeLanguage = async (lang) => {
 	// Actualiza o añade 'lang'
 	url.searchParams.set('lang', lang);
 
-	// Verifica si la URL contiene 'admin'. Si no es así, elimina el parámetro 'page'
 	if (!url.pathname.includes('/admin')) {
-		url.searchParams.delete('page');  // Elimina 'page' si no está en una ruta 'admin'
+		url.searchParams.delete('page');
 	} else if (!url.searchParams.has('page')) {
-		url.searchParams.set('page', '1');  // Establece 'page' a 1 si no existe y la URL contiene 'admin'
+		url.searchParams.set('page', '1');
 	}
 
 	// Actualiza la URL sin recargar la página
