@@ -18,7 +18,7 @@ export const updateUserSchema = Joi.object({
 	username: Joi.string().optional(),
 	mail: Joi.string().email().optional(),
 	role: Joi.number().optional().min(0).max(1),
-	password: Joi.string().optional(),
+	password: Joi.string().optional().regex(passwordRegex),
 	password_confirmation: Joi.string().when('password', {
 		is: Joi.exist(),
 		then: Joi.required().valid(Joi.ref('password')),
@@ -29,7 +29,7 @@ export const updateUserSchema = Joi.object({
 export const createUserSchema = Joi.object({
 	username: Joi.string().required().min(3).max(16),
 	mail: Joi.string().email().required(),
-	password: Joi.string().required(),
+	password: Joi.string().required().regex(passwordRegex),
 	password_confirmation: Joi.required().valid(Joi.ref('password'))
 }).label('CreateUser');
 
