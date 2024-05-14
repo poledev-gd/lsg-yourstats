@@ -68,13 +68,16 @@
 
 .progress-percent {
     position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    color: white;
+    right: 0; /* Posición ajustada a la derecha dentro del contenedor */
+    top: 0; /* Alineado a la parte superior del contenedor */
+    z-index: 2; /* Mayor z-index para que esté encima de la barra verde */
+    color: white; /* Color del texto para mejor visibilidad */
+    transform: translateY(10%); /* Ajuste vertical para centrar */
+    padding-right: 10px; /* Espaciado a la derecha para mejorar legibilidad */
+    font-weight: bold; /* Negrita para mejorar legibilidad */
 }
 
 .progress-bar {
-    overflow: hidden;
     position: relative;
     display: flex;
     align-items: center;
