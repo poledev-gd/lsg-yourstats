@@ -50,10 +50,28 @@
     display: block;
 }
 
+@keyframes loadProgressBar {
+    from {
+        width: 0%;
+    }
+    to {
+        width: var(--progress-width);
+    }
+}
+
 .progress-bar {
     height: 20px;
     background-color: #4caf50;
     border-radius: 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    /* Aplica la animación */
+    animation-name: loadProgressBar;
+    animation-duration: 2s; /* Controla la duración de la animación */
+    animation-timing-function: ease-out; /* Hace que la animación sea un poco más dinámica */
+    animation-fill-mode: forwards; /* Mantiene la propiedad width al final de la animación */
 }
 
 .progress-bar-container {
@@ -68,13 +86,16 @@
 
 .progress-percent {
     position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    color: white;
+    right: 0; /* Posición ajustada a la derecha dentro del contenedor */
+    top: 0; /* Alineado a la parte superior del contenedor */
+    z-index: 2; /* Mayor z-index para que esté encima de la barra verde */
+    color: white; /* Color del texto para mejor visibilidad */
+    transform: translateY(10%); /* Ajuste vertical para centrar */
+    padding-right: 10px; /* Espaciado a la derecha para mejorar legibilidad */
+    font-weight: bold; /* Negrita para mejorar legibilidad */
 }
 
 .progress-bar {
-    overflow: hidden;
     position: relative;
     display: flex;
     align-items: center;
@@ -155,11 +176,12 @@
 
 .stat-value {
     position: absolute;
-    right: 10px;
-    top: 50%;
-    transform: translateY(10%);
-    color: #fff;
-    font-weight: bold;
+    right: 10px;  /* Posición a la derecha dentro del contenedor */
+    top: 50%;  /* Centrado verticalmente */
+    transform: translateY(10%);  /* Ajuste fino para centrar verticalmente */
+    z-index: 3;  /* Z-index más alto para asegurar visibilidad */
+    color: white;  /* Color del texto para mejor contraste */
+    font-weight: bold;  /* Negrita para mejorar legibilidad */
 }
 
 .card-overall, .card-solo, .card-duo, .card-trio, .card-squad, .card-ltm {
