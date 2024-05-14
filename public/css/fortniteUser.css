@@ -67,11 +67,10 @@
     top: 0;
     left: 0;
     z-index: 1;
-    /* Aplica la animación */
     animation-name: loadProgressBar;
-    animation-duration: 2s; /* Controla la duración de la animación */
-    animation-timing-function: ease-out; /* Hace que la animación sea un poco más dinámica */
-    animation-fill-mode: forwards; /* Mantiene la propiedad width al final de la animación */
+    animation-duration: 2s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
 }
 
 .progress-bar-container {
