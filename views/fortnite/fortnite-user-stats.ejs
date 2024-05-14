@@ -42,8 +42,8 @@
                 <div class="progress-container">
                     <p id="fn-user-progress">Progreso:</p>
                     <div class="progress-bar-container" id="progress-bar-battlePass">
-                        <div class="progress-bar" style="width: <%= Math.min(fortnitedata.battlePass.progress, 100) %>%;"></div>
-                        <span class="progress-percent"><%= fortnitedata.battlePass.progress %>%</span> <!-- Mueve esto fuera y por encima del div progress-bar -->
+                        <div class="progress-bar" style="--progress-width: <%= Math.min(fortnitedata.battlePass.progress, 100) %>%;"></div>
+                        <span class="progress-percent"><%= fortnitedata.battlePass.progress %>%</span>
                     </div>
                 </div>
             </div>
@@ -67,7 +67,7 @@
                                         <div class="stat-block">
                                             <div class="stat-title"><%= key.replace(/([A-Z])/g, ' $1') %>:</div>
                                             <div class="progress-bar-container">
-                                                <div class="progress-bar" style="width: <%= Math.min(value, 100) /* This is a placeholder and should be calculated based on actual stat percentage */%>%"></div>
+                                                <div class="progress-bar" style="--progress-width: <%= Math.min(value, 100)%>%"></div>
                                             </div>
                                             <span class="stat-value"><%= value %></span>
                                         </div>
