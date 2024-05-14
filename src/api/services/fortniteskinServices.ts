@@ -78,7 +78,7 @@ export async function downloadImagesFromJSON(jsonFilePath: string, outputPath: s
 }
 
 const jsonFilePath = 'skins.json';
-const outputPath = 'public/img/fortnite/skins/';
+const outputPath = 'img/fortnite/skins/';
 
 //downloadImagesFromJSON(jsonFilePath, outputPath);
 
