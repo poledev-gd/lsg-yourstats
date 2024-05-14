@@ -67,13 +67,14 @@ export const LolRankingDemo = async () => {
 	if (result.status !== 200) {
 		Pino.error('Error fetching lol rank: ' + result.statusText);
 	}
-
+	
 	const json = await result.json();
 	const sortedData = json.entries.sort(
 		(a: { leaguePoints: number; },
 			b: { leaguePoints: number; }) => b.leaguePoints - a.leaguePoints);
 
 	const topUsers = sortedData.slice(0, 5);
+	
 	const summonerData = topUsers.map((player: {
 		summonerId: string,
 		summonerTAG: string,
@@ -83,7 +84,6 @@ export const LolRankingDemo = async () => {
 		summonnerTAG: player.summonerTAG,
 		leaguePoints: player.leaguePoints
 	}));
-
 	for (let player of summonerData) {
 		const summonerId = player.summonerId;
 
@@ -307,8 +307,11 @@ export const LoLGameChampWin = async (GameID: string, puuid: string): Promise<{
 	const stats = { kills: participant.kills, deaths: participant.deaths, assists: participant.assists };
 
 	const kda = ((participant.kills + participant.assists) / participant.deaths).toFixed(2);
-
-	const championIdentifier = { championName: participant.championName, championId: participant.championId };
+	let championName = participant.championName;
+	if(participant.championName === 'MonkeyKing') {
+		championName = 'Wukong';
+	}
+	const championIdentifier = { championName: championName, championId: participant.championId };
 	const isWinner = participant.win;
 	const arrayItems = [participant.item0, participant.item1, participant.item2, participant.item3, participant.item4, participant.item5, participant.item6];
 	const gameMode = json.info.gameMode;
@@ -449,9 +452,7 @@ export const LoLWinrateChamps = async (Puiid: string, gameName: string) => {
 
 	const teammatesPlayed: { [name: string]: number; } = {};
 	resultsArray.forEach(game => {
-		const teammatesinGame = game.arrayTeammates
-			;
-
+		const teammatesinGame = game.arrayTeammates;
 		for (const name in teammatesinGame) {
 			if (teammatesinGame.hasOwnProperty(name)) {
 				if (teammatesPlayed[name]) {
@@ -593,7 +594,7 @@ const puuid = 'g8CgWhodK_EZCY1Zc6PzcRMbk-ePqtOkMQguiKxUPTESGJq3Wnmbh9SgkUKD1l_0P
 //console.log(await LoLGameChampWin(aramID, puuid));
 //console.log(await LoLRankById(Gamename));
 //console.log(await RiotStatusServer());
-// console.log(await LolRankingDemo());
+//console.log(await LolRankingDemo());
 //console.log(await LoLMostPlayed(Gamename));
 
 /**
@@ -603,7 +604,7 @@ const puuid = 'g8CgWhodK_EZCY1Zc6PzcRMbk-ePqtOkMQguiKxUPTESGJq3Wnmbh9SgkUKD1l_0P
  */
 export const GetLolUserData = async (gameName: string, gameTAG: string): Promise<LoLUserData | null> => {
 	const data = await RiotDataByName(gameName, gameTAG);
-	const urlImage = 'https://ddragon.leagueoflegends.com/cdn/14.6.1/img/profileicon/';
+	const urlImage = 'https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/profile-icons/';
 	const puuid = data?.puuid;
 	if (!puuid) {
 		Pino.warn('No se encontró el usuario ' + gameName
@@ -611,8 +612,8 @@ export const GetLolUserData = async (gameName: string, gameTAG: string): Promise
 		return null;
 	}
 	const data2 = await RiotgetPUUIDInfo(puuid);
-	const preIcon = data2?.profileIconId;
-	const iconID = urlImage + preIcon + '.png';
+	const preIcon = data2?.profileIconId; 
+	const iconID = urlImage + preIcon + '.jpg';
 
 
 	const summonerId = data2.id;
