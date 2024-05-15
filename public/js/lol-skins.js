@@ -77,7 +77,7 @@ searchBar.addEventListener('submit', function (event) {
 				skinCard.appendChild(skinInfo);
 				skinCard.setAttribute('data-bs-toggle', 'modal');
 
-				const id = skin.name.replaceAll(' ', '-').replaceAll('\'', '').toLowerCase();
+				const id = skin.name.replaceAll(' ', '-').replaceAll('\'', '').replaceAll('/', '').toLowerCase();
 
 				skinCard.setAttribute('data-bs-target', '#modal-lol-skin-' + id);
 

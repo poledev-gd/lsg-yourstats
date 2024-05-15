@@ -6,7 +6,7 @@ popular skins %>
         <h3 class="container-fluid my-3" id="lol-new-skins">Skins Nuevas</h3>
         <% lolData.forEach(skin => { %>
         <div class="lol-skin-card" data-bs-toggle="modal"
-            data-bs-target="#modal-lol-skin-<%= skin.name.replaceAll(' ', '-') %>">
+            data-bs-target="#modal-lol-skin-<%= skin.name.replaceAll(' ', '-').replaceAll('\'', '').replaceAll('/', '').toLowerCase() %>">
             <img src="<%= skin.imageURL %>" alt="<%= skin.name %>">
             <div class="skin-info">
                 <p class="skin-name"><%= skin.name %></p>
