@@ -279,7 +279,8 @@ document.addEventListener('DOMContentLoaded', async () => {
                             data-mail="${user.mail}"
                             data-role="${user.role}"
                             class="edit-btn">Edit</a></td>
-                        <td><a href="/admin/users/delete/${user.id}">Delete</a></td>
+							<td><a data-bs-toggle="modal" data-bs-target="#deleteModal"
+							data-id="${user.id}" class="backoffice-delete-btn">Eliminar</a></td>
                     `;
 					tbody.appendChild(tr);
 					const editButton = tr.querySelector('.edit-btn');
@@ -292,6 +293,11 @@ document.addEventListener('DOMContentLoaded', async () => {
 						backUpdateMailInput.value = mail;
 						backUpdateRoleInput.value = role;
 						currentUserId = userId;
+					});
+					const deleteButton = tr.querySelector('.backoffice-delete-btn');
+					deleteButton.addEventListener('click', function () {
+						const deleteModalButton = document.getElementById('deleteButton2'); // Asegúrate de que este es el ID correcto del botón dentro del modal
+						deleteModalButton.setAttribute('data-id', user.id);
 					});
 				}
 			});
