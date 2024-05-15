@@ -4,6 +4,7 @@ import { UserNotFoundError } from '../errors/errors.js';
 import Pino from '../../logger.js';
 import { FirebaseUser } from '../types/FirebaseUser.js';
 import { getUserByIdentifier } from '../controllers/userController.js';
+import prismaClient from '../db/dbConnections.js';
 
 /**
  * Converts a Firestore DocumentSnapshot to a FirebaseUser object
@@ -103,7 +104,12 @@ export const deleteFirebaseUserById = async (id: string): Promise<boolean> => {
 		return false;
 	}
 
-	await firestore.collection('users').doc(id).delete();
+	const result = await firestore.collection('users').doc(id).delete();
+
+	// Delete user from rankings
+	if (result) {
+		prismaClient.userGameName.delete({ where: { id } });
+	}
 	return true;
 };
 

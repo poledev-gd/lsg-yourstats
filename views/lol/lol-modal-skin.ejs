@@ -1,0 +1,19 @@
+<%# This component takes a (skin) object to display a skin %>
+
+<div id="modal-lol-skin-<%= skin.name.replaceAll(' ', '-') %>"
+    class="modal fade
+    lol-skin-info-modal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5"><%= skin.name %></h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                    aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <% console.log(skin) %>
+                <img src="<%= skin.landscapeURL %>" alt>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,6 +1,6 @@
 import { NextFunction, Router, type Request, type Response } from 'express';
 import { renderBrawlHome, RenderBrawlStats } from '../api/controllers/brawlController.js';
-import { RenderLolIndex, renderLolSkins, renderLolStatsForPlayer,renderLolSearchSkins } from '../api/controllers/lolController.js';
+import { RenderLolIndex, renderLolSkins, renderLolStatsForPlayer, renderLolSearchSkins } from '../api/controllers/lolController.js';
 import { brawlTestData } from '../api/types/testData/brawlTestData.js';
 import { lolTestData } from '../api/types/testData/lolTestData.js';
 import { renderPasswordResetView, renderPasswordResetViewSent, renderPasswordResetSuccess } from '../api/controllers/passwordResetController.js';
@@ -54,9 +54,9 @@ webRouter.get('/password-reset-success', renderPasswordResetSuccess);
 webRouter.get('/brawl', renderBrawlHome);
 
 //! Testing routes Brawl Stars
-webRouter.get('/brawl/stats/asd', async (_req: Request, res: Response, next: NextFunction) => {
-	return res.render('./brawl/brawl-user-stats.ejs', { title: 'Brawl Stats', brawldata: brawlTestData });
-});
+// webRouter.get('/brawl/stats/asd', async (_req: Request, res: Response, next: NextFunction) => {
+// 	return res.render('./brawl/brawl-user-stats.ejs', { title: 'Brawl Stats', brawldata: brawlTestData });
+// });
 
 webRouter.get('/brawl/stats/:tag', RenderBrawlStats);
 
@@ -69,110 +69,32 @@ webRouter.get('/fortnite/stats/:tag', renderFortniteUserStats);
 webRouter.get('/lol', RenderLolIndex);
 
 //! Testing routes League of Legends
-webRouter.get('/lol/stats/asd', async (_req: Request, res: Response, next: NextFunction) => {
+// webRouter.get('/lol/stats/asd', async (_req: Request, res: Response, next: NextFunction) => {
 
-	const lolPositionsChartData = {
-		type: 'pie',
-		data: {
-			labels: Object.keys(lolTestData.games.teamPositionCount),
-			datasets: [{
-				label: 'Position',
-				data: Object.values(lolTestData.games.teamPositionCount),
-				backgroundColor: [
-					'rgb(255, 99, 132)',
-					'rgb(54, 162, 235)',
-					'rgb(255, 205, 86)',
-					'rgb(75, 192, 192)',
-					'rgb(153, 102, 255)'
-				],
-				hoverOffset: 4
-			}]
-		}
-	};
-
-	return res.render('./lol/lol-user-stats.ejs', { title: 'LoL Stats', loldata: lolTestData, lolPositionsChartData, playername: 'OSCDRY' });
-});
-
-// webRouter.get('/lol/stats/chart', async (_req: Request, res: Response, next: NextFunction) => {
-
-// 	let chartdata = {
-// 		type: 'bar',
-// 		data: {
-// 			labels: ['Q1', 'Q2', 'Q3', 'Q4'],
-// 			datasets: [{
-// 				label: 'Users',
-// 				data: [50, 60, 70, 180]
-// 			}, {
-// 				label: 'Revenue',
-// 				data: [100, 200, 300, 400]
-// 			}]
-// 		}
-// 	};
-
-// 	const dataPie = {
+// 	const lolPositionsChartData = {
 // 		type: 'pie',
 // 		data: {
-// 			labels: [
-// 				'Red',
-// 				'Blue',
-// 				'Yellow'
-// 			],
+// 			labels: Object.keys(lolTestData.games.teamPositionCount),
 // 			datasets: [{
-// 				label: 'My First Dataset',
-// 				data: [65, 59, 80, 81, 56, 55, 40],
-// 				fill: false,
-// 				borderColor: 'rgb(75, 192, 192)',
-// 				tension: 0.1
-// 			}]
-// 		}
-// 	};
-
-// 	const dataLine = {
-// 		type: 'line',
-// 		data: {
-// 			labels: [
-// 				'Red',
-// 				'Blue',
-// 				'Yellow'
-// 			],
-// 			datasets: [{
-// 				label: 'My First Dataset',
-// 				data: [300, 50, 100],
+// 				label: 'Position',
+// 				data: Object.values(lolTestData.games.teamPositionCount),
 // 				backgroundColor: [
 // 					'rgb(255, 99, 132)',
 // 					'rgb(54, 162, 235)',
-// 					'rgb(255, 205, 86)'
+// 					'rgb(255, 205, 86)',
+// 					'rgb(75, 192, 192)',
+// 					'rgb(153, 102, 255)'
 // 				],
 // 				hoverOffset: 4
 // 			}]
 // 		}
 // 	};
 
-// 	const dataDonut = {
-// 		type: 'doughnut',
-// 		data: {
-// 			labels: [
-// 				'Wins',
-// 				'Losses'
-// 			],
-// 			datasets: [{
-// 				data: [300, 50],
-// 				backgroundColor: [
-// 					'rgb(71, 202, 163)',
-// 					'rgb(255, 108, 108)'
-// 				],
-// 				hoverOffset: 4
-// 			}]
-// 		}
-// 	};
-
-
-// 	res.render('./lol/lol-user-stats.ejs', { title: 'LoL Stats Chart', loldata: lolTestData, chartdata: dataDonut });
+// 	return res.render('./lol/lol-user-stats.ejs', { title: 'LoL Stats', loldata: lolTestData, lolPositionsChartData, playername: 'OSCDRY' });
 // });
 
 webRouter.get('/lol/stats/:gamename/:gameTAG', renderLolStatsForPlayer);
 webRouter.get('/lol/skins', renderLolSkins);
 webRouter.get('/lol/skins/:skinName', renderLolSearchSkins);
-
 
 export default webRouter;
