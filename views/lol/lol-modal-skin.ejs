@@ -1,6 +1,6 @@
 <%# This component takes a (skin) object to display a skin %>
 
-<div id="modal-lol-skin-<%= skin.name.replaceAll(' ', '-').replaceAll('\'', '').replaceAll('/', '').toLowerCase() %>"
+<div id="modal-lol-skin-<%= skin.name.replaceAll(' ', '-').replaceAll('\'', '').replaceAll('/', '').replaceAll(':', '').toLowerCase() %>"
     class="modal fade
     lol-skin-info-modal" tabindex="-1" aria-hidden="true">
     <div class="modal-dialog">
