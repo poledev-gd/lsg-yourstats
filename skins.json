@@ -1,343 +1,685 @@
 [
   {
-    "name": "Grimbles",
-    "image": "https://fortnite.gg/img/items/631/shop.jpg?89",
-    "price": 1200,
-    "filePath": "/img/fortnite/skins/631.jpg"
-  },
-  {
-    "name": "Zuko Pack",
-    "image": "https://fortnite.gg/img/items/11968/shop.jpg?26",
-    "price": 2000,
-    "filePath": "/img/fortnite/skins/11968.jpg"
-  },
-  {
-    "name": "Toph Beifong Pack",
-    "image": "https://fortnite.gg/img/items/11969/shop.jpg?26",
-    "price": 2000,
-    "filePath": "/img/fortnite/skins/11969.jpg"
-  },
-  {
-    "name": "Zuko & Katara Bundle",
-    "image": "https://fortnite.gg/img/items/11970/shop.jpg?26",
-    "price": 3200,
-    "filePath": "/img/fortnite/skins/11970.jpg"
-  },
-  {
-    "name": "Air Flurry",
-    "image": "https://fortnite.gg/img/items/11920/shop.jpg?27",
-    "price": 500,
-    "filePath": "/img/fortnite/skins/11920.jpg"
-  },
-  {
-    "name": "Katara Pack",
-    "image": "https://fortnite.gg/img/items/11971/shop.jpg?26",
-    "price": 2000,
-    "filePath": "/img/fortnite/skins/11971.jpg"
-  },
-  {
     "name": "Royal Bundle",
-    "image": "https://fortnite.gg/img/items/12116/shop.jpg?4",
+    "image": "https://fortnite.gg/img/items/12116/shop.jpg?33",
     "price": 1500,
     "filePath": "/img/fortnite/skins/12116.jpg"
   },
   {
+    "name": "Billie Eilish Bundle",
+    "image": "https://fortnite.gg/img/items/12347/shop.jpg?7",
+    "price": 2300,
+    "filePath": "/img/fortnite/skins/12347.jpg"
+  },
+  {
     "name": "you should see me in a crown",
-    "image": "https://fortnite.gg/img/items/12043/shop.jpg?4",
+    "image": "https://fortnite.gg/img/items/12043/shop.jpg?33",
     "price": 500,
     "filePath": "/img/fortnite/skins/12043.jpg"
   },
   {
+    "name": "Red Roots Billie",
+    "image": "https://fortnite.gg/img/items/12341/shop.jpg?7",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/12341.jpg"
+  },
+  {
     "name": "bad guy",
-    "image": "https://fortnite.gg/img/items/12045/shop.jpg?4",
+    "image": "https://fortnite.gg/img/items/12045/shop.jpg?33",
     "price": 500,
     "filePath": "/img/fortnite/skins/12045.jpg"
   },
   {
-    "name": "Round and Round",
-    "image": "https://fortnite.gg/img/items/11494/shop.jpg?7",
-    "price": 500,
-    "filePath": "/img/fortnite/skins/11494.jpg"
-  },
-  {
-    "name": "Hip Check",
-    "image": "https://fortnite.gg/img/items/11493/shop.jpg?7",
-    "price": 200,
-    "filePath": "/img/fortnite/skins/11493.jpg"
-  },
-  {
-    "name": "Xenomorph",
-    "image": "https://fortnite.gg/img/items/4418/shop.jpg?90",
-    "price": 1600,
-    "filePath": "/img/fortnite/skins/4418.jpg"
-  },
-  {
-    "name": "Ripley & Xenomorph Bundle",
-    "image": "https://fortnite.gg/img/items/7572/shop.jpg?87",
-    "price": 2200,
-    "filePath": "/img/fortnite/skins/7572.jpg"
-  },
-  {
-    "name": "Ellen Ripley",
-    "image": "https://fortnite.gg/img/items/4419/shop.jpg?88",
-    "price": 1500,
-    "filePath": "/img/fortnite/skins/4419.jpg"
-  },
-  {
-    "name": "SPACE GEAR BUNDLE",
-    "image": "https://fortnite.gg/img/items/7573/shop.jpg?68",
-    "price": 1500,
-    "filePath": "/img/fortnite/skins/7573.jpg"
-  },
-  {
-    "name": "Burst Case Scenario",
-    "image": "https://fortnite.gg/img/items/4422/shop.jpg?71",
-    "price": 300,
-    "filePath": "/img/fortnite/skins/4422.jpg"
-  },
-  {
-    "name": "Cheyenne Dropship",
-    "image": "https://fortnite.gg/img/items/4423/shop.jpg?71",
-    "price": 1200,
-    "filePath": "/img/fortnite/skins/4423.jpg"
-  },
-  {
-    "name": "P-5000 Power Loader Arm",
-    "image": "https://fortnite.gg/img/items/4424/shop.jpg?71",
-    "price": 800,
-    "filePath": "/img/fortnite/skins/4424.jpg"
-  },
-  {
-    "name": "Nike Victory Bundle",
-    "image": "https://fortnite.gg/img/items/12119/shop.jpg?3",
-    "price": 2500,
-    "filePath": "/img/fortnite/skins/12119.jpg"
-  },
-  {
-    "name": "Nike Goddess",
-    "image": "https://fortnite.gg/img/items/12039/shop.jpg?3",
-    "price": 1200,
-    "filePath": "/img/fortnite/skins/12039.jpg"
-  },
-  {
-    "name": "Winged Victory",
-    "image": "https://fortnite.gg/img/items/12047/shop.jpg?3",
-    "price": 1200,
-    "filePath": "/img/fortnite/skins/12047.jpg"
-  },
-  {
-    "name": "Flame of Victory",
-    "image": "https://fortnite.gg/img/items/12051/shop.jpg?3",
-    "price": 800,
-    "filePath": "/img/fortnite/skins/12051.jpg"
-  },
-  {
-    "name": "Victory Leap",
-    "image": "https://fortnite.gg/img/items/12044/shop.jpg?3",
-    "price": 300,
-    "filePath": "/img/fortnite/skins/12044.jpg"
-  },
-  {
-    "name": "Star-Spangled Ranger",
-    "image": "https://fortnite.gg/img/items/769/shop.jpg?22",
-    "price": 800,
-    "filePath": "/img/fortnite/skins/769.jpg"
-  },
-  {
-    "name": "Dip",
-    "image": "https://fortnite.gg/img/items/3749/shop.jpg?59",
-    "price": 200,
-    "filePath": "/img/fortnite/skins/3749.jpg"
-  },
-  {
-    "name": "Lil' Supercar",
-    "image": "https://fortnite.gg/img/items/12120/shop.jpg",
-    "price": 500,
-    "filePath": "/img/fortnite/skins/12120.jpg"
-  },
-  {
-    "name": "Maven",
-    "image": "https://fortnite.gg/img/items/638/shop.jpg?36",
-    "price": 1200,
-    "filePath": "/img/fortnite/skins/638.jpg"
-  },
-  {
-    "name": "Primo Moves",
-    "image": "https://fortnite.gg/img/items/3933/shop.jpg?50",
-    "price": 500,
-    "filePath": "/img/fortnite/skins/3933.jpg"
-  },
-  {
-    "name": "Flower Power Bundle",
-    "image": "https://fortnite.gg/img/items/9116/shop.jpg?30",
-    "price": 2300,
-    "filePath": "/img/fortnite/skins/9116.jpg"
-  },
-  {
-    "name": "Scarlet Commander",
-    "image": "https://fortnite.gg/img/items/227/shop.jpg?226",
-    "price": 800,
-    "filePath": "/img/fortnite/skins/227.jpg"
-  },
-  {
-    "name": "Far Out Man",
-    "image": "https://fortnite.gg/img/items/736/shop.jpg?32",
-    "price": 1500,
-    "filePath": "/img/fortnite/skins/736.jpg"
-  },
-  {
-    "name": "Bananontology Bundle",
-    "image": "https://fortnite.gg/img/items/12115/shop.jpg?4",
-    "price": 1800,
-    "filePath": "/img/fortnite/skins/12115.jpg"
-  },
-  {
-    "name": "Siren",
-    "image": "https://fortnite.gg/img/items/213/shop.jpg?274",
-    "price": 1200,
-    "filePath": "/img/fortnite/skins/213.jpg"
-  },
-  {
-    "name": "Dreamflower",
-    "image": "https://fortnite.gg/img/items/735/shop.jpg?31",
-    "price": 1500,
-    "filePath": "/img/fortnite/skins/735.jpg"
-  },
-  {
-    "name": "Peelosopher Bananocrates",
-    "image": "https://fortnite.gg/img/items/12038/shop.jpg?4",
-    "price": 1200,
-    "filePath": "/img/fortnite/skins/12038.jpg"
-  },
-  {
-    "name": "Ruby",
-    "image": "https://fortnite.gg/img/items/418/shop.jpg?310",
-    "price": 1200,
-    "filePath": "/img/fortnite/skins/418.jpg"
-  },
-  {
-    "name": "Tie-dye Flyer",
-    "image": "https://fortnite.gg/img/items/1499/shop.jpg?38",
-    "price": 800,
-    "filePath": "/img/fortnite/skins/1499.jpg"
-  },
-  {
-    "name": "Peelosopher's Tools",
-    "image": "https://fortnite.gg/img/items/12028/shop.jpg?4",
-    "price": 800,
-    "filePath": "/img/fortnite/skins/12028.jpg"
-  },
-  {
-    "name": "Drumbeat",
-    "image": "https://fortnite.gg/img/items/2337/shop.jpg?32",
-    "price": 500,
-    "filePath": "/img/fortnite/skins/2337.jpg"
-  },
-  {
-    "name": "Bananallegory of the Cave",
-    "image": "https://fortnite.gg/img/items/12048/shop.jpg?4",
-    "price": 300,
-    "filePath": "/img/fortnite/skins/12048.jpg"
-  },
-  {
-    "name": "TMNT Bundle",
-    "image": "https://fortnite.gg/img/items/11186/shop.jpg?641",
-    "price": 3400,
-    "filePath": "/img/fortnite/skins/11186.jpg"
-  },
-  {
-    "name": "April O'Neil Bundle",
-    "image": "https://fortnite.gg/img/items/11187/shop.jpg?642",
-    "price": 1800,
-    "filePath": "/img/fortnite/skins/11187.jpg"
-  },
-  {
-    "name": "April O'Neil",
-    "image": "https://fortnite.gg/img/items/11021/shop.jpg?648",
-    "price": 1500,
-    "filePath": "/img/fortnite/skins/11021.jpg"
-  },
-  {
-    "name": "Leonardo",
-    "image": "https://fortnite.gg/img/items/11025/shop.jpg?647",
-    "price": 1600,
-    "filePath": "/img/fortnite/skins/11025.jpg"
-  },
-  {
-    "name": "Hero Half-Shell",
-    "image": "https://fortnite.gg/img/items/11001/shop.jpg?647",
+    "name": "Shark",
+    "image": "https://fortnite.gg/img/items/12343/shop.jpg?7",
     "price": 400,
-    "filePath": "/img/fortnite/skins/11001.jpg"
+    "filePath": "/img/fortnite/skins/12343.jpg"
   },
   {
-    "name": "Michelangelo",
-    "image": "https://fortnite.gg/img/items/11015/shop.jpg?647",
+    "name": "FNCS C5S1 Bundle",
+    "image": "https://fortnite.gg/img/items/11398/shop.jpg?554",
     "price": 1600,
-    "filePath": "/img/fortnite/skins/11015.jpg"
+    "filePath": "/img/fortnite/skins/11398.jpg"
   },
   {
-    "name": "Donatello",
-    "image": "https://fortnite.gg/img/items/11024/shop.jpg?647",
-    "price": 1600,
-    "filePath": "/img/fortnite/skins/11024.jpg"
-  },
-  {
-    "name": "Boom Mic",
-    "image": "https://fortnite.gg/img/items/11047/shop.jpg?648",
-    "price": 800,
-    "filePath": "/img/fortnite/skins/11047.jpg"
-  },
-  {
-    "name": "Raphael",
-    "image": "https://fortnite.gg/img/items/11023/shop.jpg?647",
-    "price": 1600,
-    "filePath": "/img/fortnite/skins/11023.jpg"
-  },
-  {
-    "name": "Splinter's Staff",
-    "image": "https://fortnite.gg/img/items/11367/shop.jpg?598",
-    "price": 800,
-    "filePath": "/img/fortnite/skins/11367.jpg"
-  },
-  {
-    "name": "Splinter",
-    "image": "https://fortnite.gg/img/items/11322/shop.jpg?598",
+    "name": "FNCS C5S2 Bundle",
+    "image": "https://fortnite.gg/img/items/12152/shop.jpg?24",
     "price": 1500,
-    "filePath": "/img/fortnite/skins/11322.jpg"
+    "filePath": "/img/fortnite/skins/12152.jpg"
   },
   {
-    "name": "TwitchCon Champions Locker Bundle",
-    "image": "https://fortnite.gg/img/items/10413/shop.jpg?39",
-    "price": 2400,
-    "filePath": "/img/fortnite/skins/10413.jpg"
-  },
-  {
-    "name": "Glitch",
-    "image": "https://fortnite.gg/img/items/8626/shop.jpg?68",
-    "price": 1500,
-    "filePath": "/img/fortnite/skins/8626.jpg"
-  },
-  {
-    "name": "Cold Snap",
-    "image": "https://fortnite.gg/img/items/2289/shop.jpg?149",
+    "name": "Champion Stash'd",
+    "image": "https://fortnite.gg/img/items/11400/shop.jpg?552",
     "price": 800,
-    "filePath": "/img/fortnite/skins/2289.jpg"
+    "filePath": "/img/fortnite/skins/11400.jpg"
   },
   {
-    "name": "Falcon",
-    "image": "https://fortnite.gg/img/items/1304/shop.jpg?151",
-    "price": 1500,
-    "filePath": "/img/fortnite/skins/1304.jpg"
+    "name": "Champion Siren",
+    "image": "https://fortnite.gg/img/items/11913/shop.jpg?24",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/11913.jpg"
   },
   {
-    "name": "Bloomin' Bouquet",
-    "image": "https://fortnite.gg/img/items/4355/shop.jpg?309",
+    "name": "Champion's Blade",
+    "image": "https://fortnite.gg/img/items/11206/shop.jpg?552",
+    "price": 500,
+    "filePath": "/img/fortnite/skins/11206.jpg"
+  },
+  {
+    "name": "Challenger's Crest",
+    "image": "https://fortnite.gg/img/items/12110/shop.jpg?24",
     "price": 200,
-    "filePath": "/img/fortnite/skins/4355.jpg"
+    "filePath": "/img/fortnite/skins/12110.jpg"
+  },
+  {
+    "name": "Champion's Colors",
+    "image": "https://fortnite.gg/img/items/11235/shop.jpg?552",
+    "price": 300,
+    "filePath": "/img/fortnite/skins/11235.jpg"
+  },
+  {
+    "name": "Determination Daggers",
+    "image": "https://fortnite.gg/img/items/11935/shop.jpg?24",
+    "price": 500,
+    "filePath": "/img/fortnite/skins/11935.jpg"
+  },
+  {
+    "name": "FNCS Game Day",
+    "image": "https://fortnite.gg/img/items/11939/shop.jpg?24",
+    "price": 300,
+    "filePath": "/img/fortnite/skins/11939.jpg"
+  },
+  {
+    "name": "Find the Fury",
+    "image": "https://fortnite.gg/img/items/12027/shop.jpg?24",
+    "price": 200,
+    "filePath": "/img/fortnite/skins/12027.jpg"
+  },
+  {
+    "name": "Terminator Bundle",
+    "image": "https://fortnite.gg/img/items/9994/shop.jpg?359",
+    "price": 2300,
+    "filePath": "/img/fortnite/skins/9994.jpg"
+  },
+  {
+    "name": "Terminator",
+    "image": "https://fortnite.gg/img/items/9989/shop.jpg?359",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/9989.jpg"
+  },
+  {
+    "name": "Mimetic Poly-Alloy Blades",
+    "image": "https://fortnite.gg/img/items/9992/shop.jpg?359",
+    "price": 500,
+    "filePath": "/img/fortnite/skins/9992.jpg"
+  },
+  {
+    "name": "HK-Aerial",
+    "image": "https://fortnite.gg/img/items/9991/shop.jpg?359",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/9991.jpg"
+  },
+  {
+    "name": "Tow Truck Surfer",
+    "image": "https://fortnite.gg/img/items/9990/shop.jpg?359",
+    "price": 500,
+    "filePath": "/img/fortnite/skins/9990.jpg"
+  },
+  {
+    "name": "All Might",
+    "image": "https://fortnite.gg/img/items/8960/shop.jpg?127",
+    "price": 2000,
+    "filePath": "/img/fortnite/skins/8960.jpg"
+  },
+  {
+    "name": "Symbol of Peace",
+    "image": "https://fortnite.gg/img/items/8961/shop.jpg?132",
+    "price": 300,
+    "filePath": "/img/fortnite/skins/8961.jpg"
+  },
+  {
+    "name": "All Might Bundle",
+    "image": "https://fortnite.gg/img/items/8969/shop.jpg?134",
+    "price": 2200,
+    "filePath": "/img/fortnite/skins/8969.jpg"
+  },
+  {
+    "name": "Shoto Todoroki Bundle",
+    "image": "https://fortnite.gg/img/items/10450/shop.jpg?100",
+    "price": 2400,
+    "filePath": "/img/fortnite/skins/10450.jpg"
+  },
+  {
+    "name": "Kirishima & Ashido Bundle",
+    "image": "https://fortnite.gg/img/items/10451/shop.jpg?100",
+    "price": 2800,
+    "filePath": "/img/fortnite/skins/10451.jpg"
+  },
+  {
+    "name": "League of Villains Bundle",
+    "image": "https://fortnite.gg/img/items/12349/shop.jpg?5",
+    "price": 3800,
+    "filePath": "/img/fortnite/skins/12349.jpg"
+  },
+  {
+    "name": "Tomura Shigaraki Pack",
+    "image": "https://fortnite.gg/img/items/12351/shop.jpg?5",
+    "price": 2000,
+    "filePath": "/img/fortnite/skins/12351.jpg"
+  },
+  {
+    "name": "Izuku Midoriya",
+    "image": "https://fortnite.gg/img/items/8957/shop.jpg?131",
+    "price": 1600,
+    "filePath": "/img/fortnite/skins/8957.jpg"
+  },
+  {
+    "name": "Hero Analysis",
+    "image": "https://fortnite.gg/img/items/8964/shop.jpg?132",
+    "price": 300,
+    "filePath": "/img/fortnite/skins/8964.jpg"
+  },
+  {
+    "name": "Class 1-A Bundle",
+    "image": "https://fortnite.gg/img/items/8970/shop.jpg?132",
+    "price": 2800,
+    "filePath": "/img/fortnite/skins/8970.jpg"
+  },
+  {
+    "name": "Mina Ashido",
+    "image": "https://fortnite.gg/img/items/10430/shop.jpg?102",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/10430.jpg"
+  },
+  {
+    "name": "Shoto Todoroki",
+    "image": "https://fortnite.gg/img/items/10431/shop.jpg?102",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/10431.jpg"
+  },
+  {
+    "name": "Himiko Toga Pack",
+    "image": "https://fortnite.gg/img/items/12348/shop.jpg?5",
+    "price": 2000,
+    "filePath": "/img/fortnite/skins/12348.jpg"
+  },
+  {
+    "name": "Dabi Pack",
+    "image": "https://fortnite.gg/img/items/12350/shop.jpg?5",
+    "price": 2000,
+    "filePath": "/img/fortnite/skins/12350.jpg"
+  },
+  {
+    "name": "Ochaco Uraraka",
+    "image": "https://fortnite.gg/img/items/8958/shop.jpg?126",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/8958.jpg"
+  },
+  {
+    "name": "Blackwhip Axe",
+    "image": "https://fortnite.gg/img/items/8965/shop.jpg?135",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/8965.jpg"
+  },
+  {
+    "name": "Class 1-A Gear Bundle",
+    "image": "https://fortnite.gg/img/items/8971/shop.jpg?132",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/8971.jpg"
+  },
+  {
+    "name": "Eijiro Kirishima",
+    "image": "https://fortnite.gg/img/items/10427/shop.jpg?102",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/10427.jpg"
+  },
+  {
+    "name": "Cold-Hot Hitters",
+    "image": "https://fortnite.gg/img/items/10448/shop.jpg?102",
+    "price": 1000,
+    "filePath": "/img/fortnite/skins/10448.jpg"
+  },
+  {
+    "name": "Katsuki Bakugo",
+    "image": "https://fortnite.gg/img/items/8959/shop.jpg?132",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/8959.jpg"
+  },
+  {
+    "name": "Uravity Smasher",
+    "image": "https://fortnite.gg/img/items/8966/shop.jpg?135",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/8966.jpg"
+  },
+  {
+    "name": "Coldburn Flier",
+    "image": "https://fortnite.gg/img/items/10435/shop.jpg?102",
+    "price": 1200,
+    "filePath": "/img/fortnite/skins/10435.jpg"
+  },
+  {
+    "name": "Acid Axe",
+    "image": "https://fortnite.gg/img/items/10447/shop.jpg?102",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/10447.jpg"
+  },
+  {
+    "name": "Cluster Buster",
+    "image": "https://fortnite.gg/img/items/8967/shop.jpg?135",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/8967.jpg"
+  },
+  {
+    "name": "Culture Festival Dance",
+    "image": "https://fortnite.gg/img/items/10432/shop.jpg?102",
+    "price": 500,
+    "filePath": "/img/fortnite/skins/10432.jpg"
+  },
+  {
+    "name": "All Smite",
+    "image": "https://fortnite.gg/img/items/8968/shop.jpg?134",
+    "price": 500,
+    "filePath": "/img/fortnite/skins/8968.jpg"
+  },
+  {
+    "name": "Red Riot Thrashers",
+    "image": "https://fortnite.gg/img/items/10443/shop.jpg?102",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/10443.jpg"
+  },
+  {
+    "name": "Silence is Golden Bundle",
+    "image": "https://fortnite.gg/img/items/11875/shop.jpg?5",
+    "price": 1400,
+    "filePath": "/img/fortnite/skins/11875.jpg"
+  },
+  {
+    "name": "Golden King Bundle",
+    "image": "https://fortnite.gg/img/items/11888/shop.jpg?14",
+    "price": 2500,
+    "filePath": "/img/fortnite/skins/11888.jpg"
+  },
+  {
+    "name": "Ascendant Midas",
+    "image": "https://fortnite.gg/img/items/11717/shop.jpg?14",
+    "price": 2000,
+    "filePath": "/img/fortnite/skins/11717.jpg"
+  },
+  {
+    "name": "Dynamic Hush",
+    "image": "https://fortnite.gg/img/items/11816/shop.jpg?8",
+    "price": 1200,
+    "filePath": "/img/fortnite/skins/11816.jpg"
+  },
+  {
+    "name": "Rufus",
+    "image": "https://fortnite.gg/img/items/11443/shop.jpg?13",
+    "price": 1200,
+    "filePath": "/img/fortnite/skins/11443.jpg"
+  },
+  {
+    "name": "The Golden Touch",
+    "image": "https://fortnite.gg/img/items/11844/shop.jpg?14",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/11844.jpg"
+  },
+  {
+    "name": "Silent Sting",
+    "image": "https://fortnite.gg/img/items/11843/shop.jpg?6",
+    "price": 500,
+    "filePath": "/img/fortnite/skins/11843.jpg"
+  },
+  {
+    "name": "Golden Ascension",
+    "image": "https://fortnite.gg/img/items/11855/shop.jpg?14",
+    "price": 500,
+    "filePath": "/img/fortnite/skins/11855.jpg"
+  },
+  {
+    "name": "Trash Trouncer",
+    "image": "https://fortnite.gg/img/items/11462/shop.jpg?13",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/11462.jpg"
+  },
+  {
+    "name": "Instinct",
+    "image": "https://fortnite.gg/img/items/669/shop.jpg?69",
+    "price": 1200,
+    "filePath": "/img/fortnite/skins/669.jpg"
+  },
+  {
+    "name": "Special Forces",
+    "image": "https://fortnite.gg/img/items/907/shop.jpg?11",
+    "price": 1200,
+    "filePath": "/img/fortnite/skins/907.jpg"
+  },
+  {
+    "name": "Odyssey",
+    "image": "https://fortnite.gg/img/items/11568/shop.jpg?15",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/11568.jpg"
+  },
+  {
+    "name": "Fate-Carved Warrior Bundle",
+    "image": "https://fortnite.gg/img/items/12363/shop.jpg?3",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/12363.jpg"
+  },
+  {
+    "name": "Angular Axe",
+    "image": "https://fortnite.gg/img/items/2211/shop.jpg?33",
+    "price": 500,
+    "filePath": "/img/fortnite/skins/2211.jpg"
+  },
+  {
+    "name": "Protective Zenko Bundle",
+    "image": "https://fortnite.gg/img/items/9823/shop.jpg?25",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/9823.jpg"
+  },
+  {
+    "name": "Blade of Ages",
+    "image": "https://fortnite.gg/img/items/11642/shop.jpg?15",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/11642.jpg"
+  },
+  {
+    "name": "Challenge",
+    "image": "https://fortnite.gg/img/items/12364/shop.jpg?2",
+    "price": 500,
+    "filePath": "/img/fortnite/skins/12364.jpg"
+  },
+  {
+    "name": "Astra",
+    "image": "https://fortnite.gg/img/items/308/shop.jpg?142",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/308.jpg"
+  },
+  {
+    "name": "Moniker",
+    "image": "https://fortnite.gg/img/items/756/shop.jpg?14",
+    "price": 1200,
+    "filePath": "/img/fortnite/skins/756.jpg"
+  },
+  {
+    "name": "Filet Axe",
+    "image": "https://fortnite.gg/img/items/2354/shop.jpg?15",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/2354.jpg"
+  },
+  {
+    "name": "Kimiko Five-Tails",
+    "image": "https://fortnite.gg/img/items/9715/shop.jpg?28",
+    "price": 1200,
+    "filePath": "/img/fortnite/skins/9715.jpg"
+  },
+  {
+    "name": "Maki Master",
+    "image": "https://fortnite.gg/img/items/658/shop.jpg?65",
+    "price": 1200,
+    "filePath": "/img/fortnite/skins/658.jpg"
+  },
+  {
+    "name": "Fortune",
+    "image": "https://fortnite.gg/img/items/755/shop.jpg?6",
+    "price": 1200,
+    "filePath": "/img/fortnite/skins/755.jpg"
+  },
+  {
+    "name": "Grimey",
+    "image": "https://fortnite.gg/img/items/4640/shop.jpg?117",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/4640.jpg"
+  },
+  {
+    "name": "Kitsune Claws",
+    "image": "https://fortnite.gg/img/items/9795/shop.jpg?25",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/9795.jpg"
+  },
+  {
+    "name": "Cozy Chomps",
+    "image": "https://fortnite.gg/img/items/169/shop.jpg?220",
+    "price": 1200,
+    "filePath": "/img/fortnite/skins/169.jpg"
+  },
+  {
+    "name": "Sushi Master",
+    "image": "https://fortnite.gg/img/items/737/shop.jpg?15",
+    "price": 1200,
+    "filePath": "/img/fortnite/skins/737.jpg"
+  },
+  {
+    "name": "Studded Axe",
+    "image": "https://fortnite.gg/img/items/2658/shop.jpg?75",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/2658.jpg"
+  },
+  {
+    "name": "Fox Clan Protector",
+    "image": "https://fortnite.gg/img/items/9762/shop.jpg?24",
+    "price": 300,
+    "filePath": "/img/fortnite/skins/9762.jpg"
+  },
+  {
+    "name": "Work It",
+    "image": "https://fortnite.gg/img/items/4085/shop.jpg?66",
+    "price": 500,
+    "filePath": "/img/fortnite/skins/4085.jpg"
+  },
+  {
+    "name": "Swamp Knight",
+    "image": "https://fortnite.gg/img/items/9228/shop.jpg?23",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/9228.jpg"
+  },
+  {
+    "name": "Trooper",
+    "image": "https://fortnite.gg/img/items/915/shop.jpg?40",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/915.jpg"
+  },
+  {
+    "name": "Sith Trooper",
+    "image": "https://fortnite.gg/img/items/314/shop.jpg?218",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/314.jpg"
+  },
+  {
+    "name": "Kylo Ren",
+    "image": "https://fortnite.gg/img/items/318/shop.jpg?222",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/318.jpg"
+  },
+  {
+    "name": "Imperial Stormtrooper",
+    "image": "https://fortnite.gg/img/items/336/shop.jpg?285",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/336.jpg"
+  },
+  {
+    "name": "Rise of Skywalker Pack",
+    "image": "https://fortnite.gg/img/items/7509/shop.jpg?119",
+    "price": 3500,
+    "filePath": "/img/fortnite/skins/7509.jpg"
+  },
+  {
+    "name": "Han Solo & Leia Organa Bundle",
+    "image": "https://fortnite.gg/img/items/8644/shop.jpg?328",
+    "price": 2500,
+    "filePath": "/img/fortnite/skins/8644.jpg"
+  },
+  {
+    "name": "AWR Trooper",
+    "image": "https://fortnite.gg/img/items/12220/shop.jpg?16",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/12220.jpg"
+  },
+  {
+    "name": "Lil' AT-AT",
+    "image": "https://fortnite.gg/img/items/12235/shop.jpg?16",
+    "price": 500,
+    "filePath": "/img/fortnite/skins/12235.jpg"
+  },
+  {
+    "name": "Rey",
+    "image": "https://fortnite.gg/img/items/315/shop.jpg?217",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/315.jpg"
+  },
+  {
+    "name": "Zorii Bliss",
+    "image": "https://fortnite.gg/img/items/317/shop.jpg?218",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/317.jpg"
+  },
+  {
+    "name": "Order and Peace",
+    "image": "https://fortnite.gg/img/items/7510/shop.jpg?119",
+    "price": 2000,
+    "filePath": "/img/fortnite/skins/7510.jpg"
+  },
+  {
+    "name": "BOBA FETT BUNDLE",
+    "image": "https://fortnite.gg/img/items/7702/shop.jpg?174",
+    "price": 2300,
+    "filePath": "/img/fortnite/skins/7702.jpg"
+  },
+  {
+    "name": "Han Solo",
+    "image": "https://fortnite.gg/img/items/8628/shop.jpg?308",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/8628.jpg"
+  },
+  {
+    "name": "Lando Calrissian Bundle",
+    "image": "https://fortnite.gg/img/items/12316/shop.jpg?15",
+    "price": 1800,
+    "filePath": "/img/fortnite/skins/12316.jpg"
+  },
+  {
+    "name": "Finn",
+    "image": "https://fortnite.gg/img/items/316/shop.jpg?208",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/316.jpg"
+  },
+  {
+    "name": "Dark Side",
+    "image": "https://fortnite.gg/img/items/3743/shop.jpg?282",
+    "price": 200,
+    "filePath": "/img/fortnite/skins/3743.jpg"
+  },
+  {
+    "name": "Boba Fett",
+    "image": "https://fortnite.gg/img/items/6215/shop.jpg?333",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/6215.jpg"
+  },
+  {
+    "name": "Starfighters",
+    "image": "https://fortnite.gg/img/items/7508/shop.jpg?119",
+    "price": 1800,
+    "filePath": "/img/fortnite/skins/7508.jpg"
+  },
+  {
+    "name": "Leia Organa",
+    "image": "https://fortnite.gg/img/items/8627/shop.jpg?328",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/8627.jpg"
+  },
+  {
+    "name": "Lando Calrissian",
+    "image": "https://fortnite.gg/img/items/12218/shop.jpg?16",
+    "price": 1500,
+    "filePath": "/img/fortnite/skins/12218.jpg"
+  },
+  {
+    "name": "Rey's Quarterstaff",
+    "image": "https://fortnite.gg/img/items/2567/shop.jpg?208",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/2567.jpg"
+  },
+  {
+    "name": "Resistance Thumbs Up",
+    "image": "https://fortnite.gg/img/items/3949/shop.jpg?207",
+    "price": 200,
+    "filePath": "/img/fortnite/skins/3949.jpg"
+  },
+  {
+    "name": "Boba Fett's Starship",
+    "image": "https://fortnite.gg/img/items/6216/shop.jpg?332",
+    "price": 1200,
+    "filePath": "/img/fortnite/skins/6216.jpg"
+  },
+  {
+    "name": "Electrostaff",
+    "image": "https://fortnite.gg/img/items/8646/shop.jpg?331",
+    "price": 500,
+    "filePath": "/img/fortnite/skins/8646.jpg"
+  },
+  {
+    "name": "Vibro-Ax",
+    "image": "https://fortnite.gg/img/items/12241/shop.jpg?16",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/12241.jpg"
+  },
+  {
+    "name": "Vibro-scythe",
+    "image": "https://fortnite.gg/img/items/2707/shop.jpg?210",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/2707.jpg"
+  },
+  {
+    "name": "Gaffi Stick",
+    "image": "https://fortnite.gg/img/items/6217/shop.jpg?331",
+    "price": 800,
+    "filePath": "/img/fortnite/skins/6217.jpg"
+  },
+  {
+    "name": "This Is The Way",
+    "image": "https://fortnite.gg/img/items/6349/shop.jpg?246",
+    "price": 200,
+    "filePath": "/img/fortnite/skins/6349.jpg"
+  },
+  {
+    "name": "Vibro-staff",
+    "image": "https://fortnite.gg/img/items/8647/shop.jpg?332",
+    "price": 500,
+    "filePath": "/img/fortnite/skins/8647.jpg"
+  },
+  {
+    "name": "Riot Control Baton",
+    "image": "https://fortnite.gg/img/items/2569/shop.jpg?208",
+    "price": 1200,
+    "filePath": "/img/fortnite/skins/2569.jpg"
+  },
+  {
+    "name": "Lil' Speeder Bike",
+    "image": "https://fortnite.gg/img/items/8634/shop.jpg?298",
+    "price": 500,
+    "filePath": "/img/fortnite/skins/8634.jpg"
+  },
+  {
+    "name": "First Order Tie Fighter",
+    "image": "https://fortnite.gg/img/items/1309/shop.jpg?209",
+    "price": 1200,
+    "filePath": "/img/fortnite/skins/1309.jpg"
+  },
+  {
+    "name": "Y-Wing",
+    "image": "https://fortnite.gg/img/items/1530/shop.jpg?280",
+    "price": 1200,
+    "filePath": "/img/fortnite/skins/1530.jpg"
+  },
+  {
+    "name": "Synthwave Boost",
+    "image": "https://fortnite.gg/img/items/12314/shop.jpg?15",
+    "price": 250,
+    "filePath": "/img/fortnite/skins/12314.jpg"
   },
   {
     "name": "PERSEUS'S LEVEL UP QUEST PACK",
-    "image": "https://fortnite.gg/img/items/12113/shop.jpg?4",
+    "image": "https://fortnite.gg/img/items/12113/shop.jpg?34",
     "price": 1200,
     "filePath": "/img/fortnite/skins/12113.jpg"
   },
