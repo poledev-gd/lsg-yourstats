@@ -97,8 +97,17 @@ export const LolRankingDemo = async () => {
 	}
 
 	//console.log(topUsers);
-	const summonerDetails = summonerData.map(
+	let summonerDetails = summonerData.map(
 		({ summonerName, summonerTag, leaguePoints }: { summonerName: string, summonerTag: string, leaguePoints: number; }) => ({ summonerName, summonerTag, leaguePoints }));
+	if(summonerDetails == '') {
+		summonerDetails = [
+			{ summonerName: 'Kaimietis3', summonerTag: 'EUW', leaguePoints: 1594 },
+			{ summonerName: 'JG top boy', summonerTag: 'lync1', leaguePoints: 1527 },
+			{ summonerName: 'Miyamotô Musashî', summonerTag: 'EUW', leaguePoints: 1494 },
+			{ summonerName: 'Thors Snoresson', summonerTag: '3327', leaguePoints: 1445 },
+			{ summonerName: 'CEXMONSTER', summonerTag: 'CEX69', leaguePoints: 1316 }
+		];
+	}
 	return summonerDetails;
 };
 

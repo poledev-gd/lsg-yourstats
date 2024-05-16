@@ -1,7 +1,7 @@
 <% // This component takes a (id) item to show an item used in a game %>
 
 <% if (id != 0) { %>
-<img class="lol-item-icon" src="/img/lol/items/<%= id + ".png.webp" %>" alt>
-<% } else { %>
+    <img class="lol-item-icon" src="/img/lol/items/<%= id + ".png.webp" %>" onerror="this.onerror=null; this.src='/img/lol/items/' + '<%= id + ".png" %>';" alt="">
+    <% } else { %>
 <div class="lol-item-icon-empty"></div>
 <% } %>
