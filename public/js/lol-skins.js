@@ -77,7 +77,7 @@ searchBar.addEventListener('submit', function (event) {
 				skinCard.appendChild(skinInfo);
 				skinCard.setAttribute('data-bs-toggle', 'modal');
 
-				const id = skin.name.replaceAll(' ', '-').replaceAll('\'', '').replaceAll('/', '').toLowerCase();
+				const id = skin.name.replaceAll(' ', '-').replaceAll('\'', '').replaceAll('/', '').replaceAll(':', '').toLowerCase();
 
 				skinCard.setAttribute('data-bs-target', '#modal-lol-skin-' + id);
 
@@ -116,7 +116,7 @@ searchBar.addEventListener('submit', function (event) {
 				modalHeader.appendChild(modalTitle);
 				modalHeader.appendChild(closeButton);
 
-				modal.setAttribute('aria-labelledby', 'modal' +  + 'Label');
+				modal.setAttribute('aria-labelledby', 'modal' + + 'Label');
 				modal.setAttribute('aria-hidden', 'true');
 
 				modalBody.appendChild(modalBodyImg);
