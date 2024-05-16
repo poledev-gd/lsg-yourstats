@@ -1,5 +1,45 @@
 [
   {
+    "name": "Faerie Court Tristana",
+    "releaseDate": "May 15, 2024 7:00am GMT/UTC",
+    "wishlistStatus": "+ Wishlist",
+    "popularity": "0",
+    "cost": "1350",
+    "imageURL": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/tristana/skins/skin61/tristanaloadscreen_61.skins_tristana_skin61.jpg",
+    "landscapeURL": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/tristana/skins/skin61/images/tristana_splash_uncentered_61.skins_tristana_skin61.jpg",
+    "chromaURL": "https://www.mobafire.com/images/champion/skins/chromas/akali-empyrean.jpg"
+  },
+  {
+    "name": "Faerie Court Lux",
+    "releaseDate": "May 15, 2024 7:00am GMT/UTC",
+    "wishlistStatus": "+ Wishlist",
+    "popularity": "0",
+    "cost": "1350",
+    "imageURL": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin61/luxloadscreen_61.skins_lux_skin61.jpg",
+    "landscapeURL": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/lux/skins/skin61/images/lux_splash_uncentered_61.skins_lux_skin61.jpg",
+    "chromaURL": "https://www.mobafire.com/images/champion/skins/chromas/akali-empyrean.jpg"
+  },
+  {
+    "name": "Faerie Court Soraka",
+    "releaseDate": "May 15, 2024 7:00am GMT/UTC",
+    "wishlistStatus": "+ Wishlist",
+    "popularity": "0",
+    "cost": "1350",
+    "imageURL": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/soraka/skins/skin44/sorakaloadscreen_44.skins_soraka_skin44.jpg",
+    "landscapeURL": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/soraka/skins/skin44/images/soraka_splash_uncentered_44.skins_soraka_skin44.jpg",
+    "chromaURL": "https://www.mobafire.com/images/champion/skins/chromas/akali-empyrean.jpg"
+  },
+  {
+    "name": "Faerie Court Lillia",
+    "releaseDate": "May 15, 2024 7:00am GMT/UTC",
+    "wishlistStatus": "+ Wishlist",
+    "popularity": "0",
+    "cost": "1350",
+    "imageURL": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/lillia/skins/skin28/lillialoadscreen_28.skins_lillia_skin28.jpg",
+    "landscapeURL": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/lillia/skins/skin28/images/lillia_splash_uncentered_28.skins_lillia_skin28.jpg",
+    "chromaURL": "https://www.mobafire.com/images/champion/skins/chromas/akali-empyrean.jpg"
+  },
+  {
     "name": "Empyrean Akali",
     "releaseDate": "May 1, 2024 7:00am GMT/UTC",
     "wishlistStatus": "+ Wishlist",
