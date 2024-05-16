@@ -130,9 +130,9 @@ This project was developed as a final project for the La Salle Gracia's Web Appl
 
 Pol Condal - [GitHub](https://github.com/polcondal) - polcondalgarcia@gmail.com
 
-Joan Linares - [GitHub](https://github.com/oscdry) - [joan.linares@gracia.lasalle.cat](joan.linares@gracia.lasalle.cat)
+Joan Linares - [GitHub](https://github.com/JoanLinares) - [joan.linares@gracia.lasalle.cat](joan.linares@gracia.lasalle.cat)
 
-Oscar Sanz Sánchez - [GitHub](https://github.com/JoanLinares) - [oscar.sanz@gracia.lasalle.cat](oscar.sanz@gracia.lasalle.cat)
+Oscar Sanz Sánchez - [GitHub](https://github.com/oscdry) - [oscar.sanz@gracia.lasalle.cat](oscar.sanz@gracia.lasalle.cat)
 
 
 ### Built With
